@@ -1,0 +1,20 @@
+import numpy as np
+
+A = np.array([[2, -1, 0],
+              [-1, 2, -1],
+              [0, -1, 2]])
+
+print("Матрица A:")
+print(A)
+
+
+fro_norm = np.linalg.norm(A)           # Фробениуса
+col_norm = np.linalg.norm(A, ord=1)    # максимум по столбцам
+row_norm = np.linalg.norm(A, ord=np.inf) # максимум по строкам
+spec_norm = np.linalg.norm(A, ord=2)   # спектральная
+
+print(f"\nНорма Фробениуса: {fro_norm:.3f}")
+print(f"Норма L1 (по столбцам): {col_norm:.3f}")
+print(f"Норма L∞ (по строкам): {row_norm:.3f}")
+print(f"Спектральная норма: {spec_norm:.3f}")
+
